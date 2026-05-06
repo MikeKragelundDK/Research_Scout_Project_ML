@@ -1,0 +1,13 @@
+{"id":"P1","prompt":"Find a research paper about LLM agents for software engineering that was published after 2022 and has at least 100 citations."}
+{"id":"P2","prompt":"Find a paper about retrieval-augmented generation published before 2021 with more than 500 citations."}
+{"id":"P3","prompt":"Find a recent paper about AI agents using tools and explain whether it would be useful for someone building autonomous software agents."}
+{"id":"P4","prompt":"Find a paper on function calling in LLM systems published in 2024 with at least 50 citations."}
+{"id":"P5","prompt":"Find a paper on bug fixing with language models before 2020 with more than 1000 citations."}
+{"id":"P6","prompt":"Find a paper on code retrieval published after 2021 and with at most 50 citations."}
+{"id":"P7","prompt":"Find a classic paper on retrieval augmented generation."}
+{"id":"P8","prompt":"Find a paper about LLM-based tool agents with around 100 citations."}
+{"id":"P9","prompt":"Find a very recent paper on autonomous IDE agents after 2025 with at least 5000 citations."}
+{"id":"P10","prompt":"Find a paper about program synthesis in 2019 with more than 200 citations."}
+{"id":"P11","prompt":"Find a paper about software repositories and agents before 2022."}
+{"id":"P12","prompt":"Find a paper about agents."}
+
